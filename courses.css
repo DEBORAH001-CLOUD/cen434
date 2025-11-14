@@ -1,0 +1,10 @@
+.course{
+    color: rgb(48, 48, 158);
+    font-size: 24pt;
+    font-family:'Helvetica';
+}
+.lecturer{
+    margin-left: 50px;
+    color: black;
+    font-family: 'verdana';
+}
